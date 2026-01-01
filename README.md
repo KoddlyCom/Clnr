@@ -8,7 +8,7 @@
 [![Swift](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
 [![macOS](https://img.shields.io/badge/macOS-13.0+-blue.svg)](https://www.apple.com/macos)
 
-**Download [Download](https://github.com/KoddlyCom/Clnr/releases/latest)** 
+**[Download](https://github.com/KoddlyCom/Clnr/releases/latest)** 
 
 ## Features
 
