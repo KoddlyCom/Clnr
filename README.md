@@ -1,4 +1,4 @@
-<img src="https://clnr.koddly.com/assets/icon.png" alt="Clnr Icon" width="450">
+<img src="https://clnr.koddly.com/assets/icon.png" alt="Clnr Icon" width="48">
 
 # Clnr
 
