@@ -1,3 +1,5 @@
+<img src="https://clnr.koddly.com/assets/icon.png" alt="Clnr Icon" width="450">
+
 # Clnr
 
 > Clean HTML, tracking parameters, and formatting from your clipboard
@@ -5,6 +7,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Swift](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
 [![macOS](https://img.shields.io/badge/macOS-13.0+-blue.svg)](https://www.apple.com/macos)
+
+**Download** the latest version from [Releases](https://github.com/KoddlyCom/Clnr/releases/latest)
 
 ## Features
 
@@ -18,7 +22,7 @@
 
 ## Screenshots
 
-<img src="screenshot.png" alt="Clnr Interface" width="450">
+<img src="https://clnr.koddly.com/assets/screenshot.png" alt="Clnr Interface" width="450">
 
 *Clnr's clean and intuitive interface showing before and after text cleaning*
 
@@ -34,7 +38,7 @@
 
 ### Download
 
-Download the latest version from [Releases](https://github.com/evolution/clnr/releases/latest)
+Download the latest version from [Releases](https://github.com/KoddlyCom/Clnr/releases/latest)
 
 1. Download the `.dmg` file
 2. Open it and drag Clnr to Applications
@@ -43,7 +47,7 @@ Download the latest version from [Releases](https://github.com/evolution/clnr/re
 ### Build from Source
 
 ```bash
-git clone https://github.com/evolution/clnr.git
+git clone https://github.com/KoddlyCom/Clnr.git
 cd clnr
 open Clnr.xcodeproj
 # Build in Xcode (⌘+B)
@@ -52,10 +56,9 @@ open Clnr.xcodeproj
 ## Usage
 
 ### Quick Cleaning (Recommended)
-1. Copy text with ⌘C (works normally)
-2. Press ⌘C again quickly (within 0.5 seconds)
-3. Your clipboard is now cleaned!
-4. Paste anywhere with ⌘V
+1. Copy text with ⌘C+C (works normally)
+2. Your clipboard is now cleaned!
+3. Paste anywhere with ⌘V
 
 ### Manual Cleaning
 1. Click the menu bar icon
@@ -86,7 +89,6 @@ open Clnr.xcodeproj
 
 Access settings by clicking the gear icon in the app:
 
-- **Copy actions to trigger**: Number of ⌘C presses needed (default: 2)
 - **Show notifications**: Get feedback when cleaning happens
 - **Keep history**: Save manually copied items (shortcut cleaning never saves)
 - **Text cleaning options**: Customize what gets cleaned
@@ -145,9 +147,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-- 🐛 [Report bugs](https://github.com/evolution/clnr/issues)
-- 💡 [Request features](https://github.com/evolution/clnr/discussions)
-- ❓ [Ask questions](https://github.com/evolution/clnr/discussions)
+- 🐛 [Report bugs](https://github.com/KoddlyCom/Clnr/issues)
+- 💡 [Request features](https://github.com/KoddlyCom/Clnr/discussions)
+- ❓ [Ask questions](https://github.com/KoddlyCom/Clnr/discussions)
 
 ## Acknowledgments
 
