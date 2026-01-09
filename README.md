@@ -8,7 +8,6 @@
 [![Swift](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
 [![macOS](https://img.shields.io/badge/macOS-13.0+-blue.svg)](https://www.apple.com/macos)
 
-**[Download](https://github.com/KoddlyCom/Clnr/releases/latest)** 
 
 ## Features
 
@@ -33,25 +32,6 @@
 - Press ⌘C twice quickly (⌘C+C) to clean the text you just copied
 - No automatic monitoring of every clipboard action
 - Only saves to history when you explicitly copy from the app interface
-
-## Installation
-
-### Download
-
-Download the latest version from [Releases](https://github.com/KoddlyCom/Clnr/releases/latest)
-
-1. Download the `.dmg` file
-2. Open it and drag Clnr to Applications
-3. Launch from Applications or Spotlight
-
-### Build from Source
-
-```bash
-git clone https://github.com/KoddlyCom/Clnr.git
-cd clnr
-open Clnr.xcodeproj
-# Build in Xcode (⌘+B)
-```
 
 ## Usage
 
